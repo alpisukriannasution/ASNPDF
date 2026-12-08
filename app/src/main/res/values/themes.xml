@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="asn_background">#121315</color>
+    <style name="Theme.AsnPdf" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/asn_background</item>
+        <item name="android:colorBackground">@color/asn_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:colorControlHighlight">@android:color/transparent</item>
+    </style>
+</resources>
