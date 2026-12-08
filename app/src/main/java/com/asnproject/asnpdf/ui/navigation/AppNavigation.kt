@@ -93,10 +93,10 @@ fun AppNavigation(app: AppViewModel) {
     ) {
         composable(Routes.HOME) {
             HomeScreen(
-                onOpenPdf = {
-                    app.handOff(it)
-                    navController.go(Routes.EDITOR)
-                },
+                // Hasil pemilih berkas tiba saat Activity baru STARTED (belum RESUMED), sehingga
+                // NavController.go() akan menolaknya dan pengguna tertahan di beranda. Serahkan ke
+                // jalur `incoming` (sama dengan Buka dengan / Bagikan) yang tidak memakai guard itu.
+                onOpenPdf = { app.incoming = it },
                 onMerge = { navController.go(Routes.MERGE) },
                 onCompress = { navController.go(Routes.COMPRESS) },
                 onMetadata = { navController.go(Routes.METADATA) }

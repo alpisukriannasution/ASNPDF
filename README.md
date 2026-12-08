@@ -8,7 +8,7 @@ dan tidak ada data yang dikirim ke mana pun.
 | Pengembang | Alpi Sukrian Nasution · ASN Project |
 | Suite | ASN Suite |
 | Application ID | `com.asnproject.asnpdf` |
-| Versi | 1.4 (Final) · `versionCode 5` |
+| Versi | 1.4.1 (Final) · `versionCode 6` |
 | Antarmuka | Bahasa Indonesia · tema gelap · font Manrope |
 
 > *Custom build* dari [PDF Toolkit (Pdf_Tools)](https://github.com/Karna14314/Pdf_Tools).
