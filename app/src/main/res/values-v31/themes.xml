@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AsnPdf" parent="android:Theme.Material.NoActionBar" />
+
+    <style name="Theme.AsnPdf" parent="Base.Theme.AsnPdf">
+        <item name="android:windowBackground">@color/asn_background</item>
+        <item name="android:colorBackground">@color/asn_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:colorControlHighlight">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground">@color/asn_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+    </style>
+</resources>

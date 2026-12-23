@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ASN PDF</string>
+
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_change">Ganti</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_discard">Buang</string>
+    <string name="action_extract">Ekstrak</string>
+    <string name="action_open">Buka</string>
+    <string name="action_open_pdf">Buka PDF</string>
+    <string name="action_remove">Buang dari daftar</string>
+    <string name="action_rotate">Putar</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_saving">Menyimpan…</string>
+    <string name="action_select_all">Pilih semua</string>
+    <string name="action_select_none">Batal pilih</string>
+    <string name="action_select_pdf">Pilih PDF</string>
+    <string name="action_undo">Urungkan</string>
+
+    <string name="cd_page">Halaman %1$d</string>
+    <string name="cd_selected">Terpilih</string>
+
+    <string name="error_no_file_picker">Tidak ada pengelola berkas yang kompatibel di perangkat ini</string>
+    <string name="error_no_pdf_viewer">Tidak ada aplikasi untuk membuka PDF</string>
+    <string name="error_unknown">Terjadi kesalahan</string>
+
+    <string name="result_success">Berhasil</string>
+    <string name="result_failed">Gagal</string>
+
+    <string name="home_title">Alat PDF</string>
+    <string name="feature_merge">Gabung PDF</string>
+    <string name="feature_merge_desc">Satukan beberapa PDF atau gambar menjadi satu berkas</string>
+    <string name="feature_compress">Kompres PDF</string>
+    <string name="feature_compress_desc">Perkecil ukuran berkas PDF</string>
+    <string name="feature_metadata">Pengaturan Metadata</string>
+    <string name="feature_metadata_desc">Lihat, ubah, atau hapus properti PDF</string>
+
+    <string name="mode_edit">Mode Edit</string>
+    <string name="mode_read">Mode Baca</string>
+    <string name="editor_opening">Membuka PDF…</string>
+    <string name="editor_open_failed_title">PDF tidak dapat dibuka</string>
+    <string name="editor_open_failed">Berkas rusak atau formatnya tidak didukung.</string>
+    <string name="editor_session_expired">Sesi berakhir. Buka kembali PDF dari beranda.</string>
+    <string name="editor_hint">%1$d halaman · ketuk untuk memilih, tahan lalu geser untuk mengurutkan</string>
+    <string name="editor_selected">%1$d dari %2$d halaman dipilih</string>
+    <string name="editor_saved">%1$d halaman disimpan (%2$s).</string>
+    <string name="editor_discard_title">Buang perubahan?</string>
+    <string name="editor_discard_message">Perubahan urutan, rotasi, dan penghapusan halaman belum disimpan.</string>
+    <string name="editor_delete_title">Hapus %1$d halaman?</string>
+    <string name="editor_delete_message">Halaman dihapus dari hasil edit. Berkas asli tidak diubah dan penghapusan dapat diurungkan.</string>
+    <string name="reader_position">%1$d / %2$d</string>
+    <string name="reader_zoom">Zoom %1$.1f×</string>
+
+    <string name="password_required">Kata sandi diperlukan</string>
+    <string name="password_prompt">PDF ini dilindungi kata sandi. Masukkan kata sandi untuk membukanya.</string>
+    <string name="password_wrong">Kata sandi salah</string>
+    <string name="label_password">Kata sandi</string>
+
+    <string name="merge_empty_title">Belum ada berkas dipilih</string>
+    <string name="merge_empty_message">Tambahkan dua atau lebih PDF atau gambar (JPG, PNG, WebP) untuk digabung.</string>
+    <string name="merge_add">Tambah berkas</string>
+    <string name="merge_hint">%1$d berkas · tahan lalu geser untuk mengurutkan</string>
+    <string name="merge_action">Gabung %1$d berkas</string>
+    <string name="merge_progress">Menggabungkan berkas…</string>
+    <string name="merge_item_pdf">%1$d halaman · %2$s</string>
+    <string name="merge_item_image">Gambar · %1$s</string>
+    <string name="merge_skipped_title">Sebagian berkas dilewati</string>
+    <string name="merge_skipped_message">Berkas berikut dilindungi kata sandi, rusak, atau bukan PDF/gambar:\n\n%1$s</string>
+    <string name="merge_success">%1$d berkas berhasil digabung (%2$s).</string>
+
+    <string name="compress_no_file">Belum ada PDF dipilih</string>
+    <string name="compress_no_file_hint">Pilih berkas PDF untuk diperkecil</string>
+    <string name="compress_mode_normal">Normal</string>
+    <string name="compress_mode_target">Ukuran Target</string>
+    <string name="compress_better_quality">Kualitas lebih baik</string>
+    <string name="compress_smaller_file">Berkas lebih kecil</string>
+    <string name="compress_level_high_quality">Kualitas tinggi</string>
+    <string name="compress_level_balanced">Seimbang</string>
+    <string name="compress_level_compressed">Terkompresi</string>
+    <string name="compress_level_maximum">Kompresi maksimum</string>
+    <string name="compress_target_label">Ukuran target</string>
+    <string name="compress_action">Kompres</string>
+    <string name="compress_progress">Mengompres PDF…</string>
+    <string name="compress_sizes">Sebelum: %1$s\nSesudah: %2$s</string>
+    <string name="compress_saved">Hemat: %1$s (%2$d%%)</string>
+    <string name="compress_not_reduced">Ukuran tidak berkurang. PDF ini kemungkinan sudah minimal atau sebagian besar berisi teks dan vektor. Coba tingkat kompresi lebih tinggi.</string>
+    <string name="compress_target_reached">Ukuran target %1$s tercapai.</string>
+    <string name="compress_target_missed">Ukuran target %1$s tidak tercapai. Hasil terbaik telah disimpan.</string>
+
+    <string name="metadata_empty_title">Belum ada PDF dipilih</string>
+    <string name="metadata_empty_message">Pilih berkas PDF untuk melihat dan mengubah metadatanya.</string>
+    <string name="metadata_error_title">PDF tidak dapat dibaca</string>
+    <string name="metadata_loading">Membaca metadata…</string>
+    <string name="metadata_pages_size">%1$d halaman · %2$s</string>
+    <string name="metadata_save">Simpan perubahan</string>
+    <string name="metadata_strip">Hapus semua metadata</string>
+    <string name="metadata_processing">Memproses…</string>
+    <string name="metadata_updated">Metadata berhasil diperbarui.</string>
+    <string name="metadata_unknown">Tidak diketahui</string>
+    <string name="label_title">Judul</string>
+    <string name="label_author">Penulis</string>
+    <string name="label_subject">Subjek</string>
+    <string name="label_keywords">Kata kunci</string>
+    <string name="label_creator">Pembuat</string>
+    <string name="label_producer">Pembuat berkas</string>
+    <string name="label_created">Dibuat</string>
+    <string name="label_modified">Diubah</string>
+    <string name="label_pdf_version">Versi PDF</string>
+</resources>
